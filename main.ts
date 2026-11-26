@@ -2,7 +2,7 @@ import { mkdirSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 
 const PLACARD =
-  "Stapler, painted steel, c. 2019. Bound the Covenant of Quarterly Budgets; every staple a vow, every jam a schism. Excavated from Desk 7, Accounts.";
+  "Stapler, painted steel, c. 2019. Bound the Covenant of Quarterly Budgets. Jams catalogued as schisms. Excavated from Desk 7, Accounts.";
 
 const outDir = process.env.MAKEFUN_OUTPUT_DIR;
 if (!outDir) {

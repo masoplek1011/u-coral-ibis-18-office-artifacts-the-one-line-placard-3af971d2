@@ -10,9 +10,9 @@ artifact from a lost civilisation — to `$MAKEFUN_OUTPUT_DIR/entry.txt`.
 
 ## The placard
 
-> Stapler, painted steel, c. 2019. Bound the Covenant of Quarterly Budgets; every staple a vow, every jam a schism. Excavated from Desk 7, Accounts.
+> Stapler, painted steel, c. 2019. Bound the Covenant of Quarterly Budgets. Jams catalogued as schisms. Excavated from Desk 7, Accounts.
 
-Character count: **146** (one line, within the 1–180 character gate).
+Character count: **134** (one line, within the 1–180 character gate).
 
 ## Run
 
